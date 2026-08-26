@@ -1,0 +1,144 @@
+:root {
+  color-scheme: dark;
+  --bg: #12161c;
+  --panel: #1a2028;
+  --text: #eef2f6;
+  --muted: #9aa5b1;
+  --content: #2ecc71;
+  --ads: #e74c3c;
+  --other: #5b6b7c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 320px;
+  font: 13px/1.45 "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+main {
+  padding: 16px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.muted {
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+
+#page-title {
+  max-height: 2.9em;
+  overflow: hidden;
+}
+
+#hero {
+  margin: 18px 0 12px;
+  text-align: center;
+}
+
+#big-number {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+#big-label {
+  color: var(--muted);
+  text-transform: lowercase;
+}
+
+.bar {
+  display: flex;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #0d1116;
+}
+
+.bar span {
+  display: block;
+  min-width: 0;
+}
+
+#bar-content { background: var(--content); width: 0; }
+#bar-ads { background: var(--ads); width: 0; }
+#bar-other { background: var(--other); width: 0; }
+
+.legend {
+  list-style: none;
+  padding: 12px 0 0;
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend strong {
+  margin-left: auto;
+}
+
+.swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 99px;
+  display: inline-block;
+}
+
+.swatch.content { background: var(--content); }
+.swatch.ads { background: var(--ads); }
+.swatch.other { background: var(--other); }
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 14px 0 8px;
+}
+
+.stats div:last-child {
+  grid-column: 1 / -1;
+}
+
+dt {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+dd {
+  margin: 2px 0 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.toggle {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-top: 12px;
+  padding: 10px;
+  background: var(--panel);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#status {
+  min-height: 1.4em;
+}
+
+.error {
+  color: #ff8a7a;
+}

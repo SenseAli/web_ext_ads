@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Content vs Ads</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Content vs Ads</h1>
+        <p id="page-title" class="muted">Measuring this page…</p>
+      </header>
+
+      <section id="hero">
+        <div id="big-number">—</div>
+        <div id="big-label">real content</div>
+      </section>
+
+      <div class="bar" aria-hidden="true">
+        <span id="bar-content"></span>
+        <span id="bar-ads"></span>
+        <span id="bar-other"></span>
+      </div>
+
+      <ul class="legend">
+        <li><i class="swatch content"></i> Content <strong id="pct-content">—</strong></li>
+        <li><i class="swatch ads"></i> Ads <strong id="pct-ads">—</strong></li>
+        <li><i class="swatch other"></i> Chrome / other <strong id="pct-other">—</strong></li>
+      </ul>
+
+      <dl class="stats">
+        <div>
+          <dt>Readability text</dt>
+          <dd id="stat-content-chars">—</dd>
+        </div>
+        <div>
+          <dt>Visible page text</dt>
+          <dd id="stat-page-chars">—</dd>
+        </div>
+        <div>
+          <dt>Ad slots found</dt>
+          <dd id="stat-ads">—</dd>
+        </div>
+      </dl>
+
+      <p id="status" class="muted"></p>
+
+      <label class="toggle">
+        <input type="checkbox" id="highlight" />
+        Highlight content and ads on the page
+      </label>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
