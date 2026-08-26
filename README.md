@@ -10,14 +10,7 @@ A Manifest V3 Chrome extension that estimates how much of a page is **real conte
 
 The toolbar badge is the content percentage. Click the icon for a breakdown. Optionally outline content (green) and ads (red) on the page.
 
-This is an estimate. Lazy-loaded ads, custom widgets, and unusual layouts will shift the numbers.
+This is an estimate. 
 
-## Load in Chrome
-
-1. Open `chrome://extensions`
-2. Turn on **Developer mode**
-3. Click **Load unpacked**
-4. Select this folder (`content-vs-ads`)
-5. Open an article page and click the extension icon
 
 `vendor/Readability.js` is Mozilla’s library (Apache-2.0).
